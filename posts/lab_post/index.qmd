@@ -1,0 +1,24 @@
+---
+title: "Welcome To My Blog"
+author: "Amar Gill"
+date: "2026-01-13"
+categories: [info]
+# draft: true
+---
+
+I have been playing League of Legends (LoL) for 7 years at this moment. It's 
+been a long journey of learning and making mistakes to where I have reached. From humble beginnings to now 
+becoming frustrated over things outside of my control, I have experienced a wide range of emotions and feelings 
+from playing the game. But the largest part I have learned from all the time I have played LoL for, is the 
+idea of data science.
+
+At the time in high school, the idea of statistics, let alone data science, wasn't a thing explored in class.
+Even in first year of my undergraduate degree, I knew nothing about statistics as a field of study. But what I did 
+enjoy were sites like [lolalytics](https://lolalytics.com/lol/pyke/build/) and [OP.GG](https://op.gg/lol/summoners/na/Black%20Leg%20Sanji-ANIME)
+(Links to my favourite character and my personal profile for funises). These sites offered data the game itself never did 
+and I found the information incredibly thought provoking. Seeing what a gold mine of details are present but never shown to
+the player was jaw dropping to me. Making the connections to my playstyle and gameplay to what the numbers reflected was, 
+and still is cool to me.
+
+
+

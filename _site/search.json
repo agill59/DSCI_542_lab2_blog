@@ -1,0 +1,23 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "DSCI_542_lab2_blog",
+    "section": "",
+    "text": "Welcome To My Blog\n\n\n\ninfo\n\n\n\n\n\n\n\n\n\nJan 13, 2026\n\n\nAmar Gill\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this blog"
+  },
+  {
+    "objectID": "posts/lab_post/index.html",
+    "href": "posts/lab_post/index.html",
+    "title": "Welcome To My Blog",
+    "section": "",
+    "text": "I have been playing League of Legends (LoL) for 7 years at this moment. It’s been a long journey of learning and making mistakes to where I have reached. From humble beginnings to now becoming frustrated over things outside of my control, I have experienced a wide range of emotions and feelings from playing the game. But the largest part I have learned from all the time I have played LoL for, is the idea of data science.\nAt the time in high school, the idea of statistics, let alone data science, wasn’t a thing explored in class. Even in first year of my undergraduate degree, I knew nothing about statistics as a field of study. But what I did enjoy were sites like lolalytics"
+  }
+]
